@@ -1,0 +1,4 @@
+.env
+pingmint-data.json
+__pycache__/
+*.pyc

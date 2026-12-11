@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="0.55" stop-color="#131a33"/>
+      <stop offset="1" stop-color="#1b1035"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9945FF"/>
+      <stop offset="1" stop-color="#14F195"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="10" fill="url(#bar)"/>
+  <circle cx="1050" cy="90" r="190" fill="#ff6b81" opacity="0.10"/>
+  <circle cx="120" cy="620" r="150" fill="#9945FF" opacity="0.12"/>
+  <text x="72" y="108" font-family="DejaVu Sans, Arial, sans-serif" font-size="30" font-weight="bold" fill="#ffffff">◎ PingMint</text>
+  <text x="1128" y="108" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" fill="#9aa7c7">Alert by @aselolee99</text>
+  <text x="72" y="215" font-family="DejaVu Sans, Arial, sans-serif" font-size="34" fill="#c7d2fe">Bonk</text>
+  <text x="72" y="320" font-family="DejaVu Sans, Arial, sans-serif" font-size="104" font-weight="bold" fill="#ffffff">BONK</text>
+  <text x="72" y="425" font-family="DejaVu Sans, Arial, sans-serif" font-size="72" font-weight="bold" fill="#ff6b81">▼ -0.01%</text>
+  <text x="72" y="505" font-family="DejaVu Sans, Arial, sans-serif" font-size="44" fill="#e5e9f5">Now $0.00000186 <tspan fill="#9aa7c7" font-size="30">(was $0.00000186)</tspan></text>
+  <text x="72" y="580" font-family="DejaVu Sans, Arial, sans-serif" font-size="27" fill="#9aa7c7">BONK moved down -0.01% · mint DezX…B263</text>
+  <text x="72" y="628" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" fill="#72809f">11 Dec 2026 · 05:52 UTC · Solana slot 480,091,480 · Data by CoinGecko API · Not financial advice</text>
+</svg>
